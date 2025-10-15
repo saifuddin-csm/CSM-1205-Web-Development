@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Product Form</title>
+</head>
+<body>
+    <h1 style="text-align: center;">Food Product Entry</h1>
+    
+    <form action="https://formspree.io/f/xnngbygk" method="post">
+        <fieldset>
+            <legend >Product Details</legend>
+            
+            <label for="product-name">Product Name:</label><br>
+            <input type="text" id="product-name" name="product-name" placeholder="Enter name" required><br><br>
+            
+            <label for="type">Product Type:</label><br>
+            <select id="type" name="type">
+                <option value="">--Choose Type--</option>
+                <option value="drink">Drink</option>
+                <option value="snack">Snack</option>
+                <option value="dessert">Dessert</option>
+            </select><br><br>
+            
+            <label for="notes">Notes:</label><br>
+            <textarea id="notes" name="notes" rows="3" cols="30" placeholder="Describe your product"></textarea><br><br>
+        </fieldset>
+        
+        <fieldset>
+            <legend>Product Info</legend>
+            
+            <label>Packaging:</label><br>
+            <input type="radio" id="small" name="packaging" value="small">
+            <label for="small">Small</label>
+            <input type="radio" id="large" name="packaging" value="large">
+            <label for="large">Large</label><br><br>
+            
+            <label>Allergens:</label><br>
+            <input type="checkbox" id="nuts" name="allergens" value="nuts">
+            <label for="nuts">Nuts</label>
+            <input type="checkbox" id="gluten" name="allergens" value="gluten">
+            <label for="gluten">Gluten</label><br><br>
+            
+            <label for="launch-date">Launch Date:</label><br>
+            <input type="date" id="launch-date" name="launch-date"><br><br>
+        </fieldset>
+        
+        <fieldset>
+            <legend>Contact</legend>
+            
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="your.email@example.com" required><br><br>
+            
+            <label for="phone">Phone:</label><br>
+            <input type="tel" id="phone" name="phone" placeholder="123-456-7890" pattern="01-[3,5,7,8,9]-[0-9]{8}"><br><br>
+            
+            <label for="file-upload">Product Photo:</label><br>
+            <input type="file" id="file-upload" name="product-photo"><br><br>
+        </fieldset>
+        
+        <input type="submit" value="Submit">
+        <input type="reset" value="Clear">
+    </form>
+</body>
+</html>
